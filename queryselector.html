@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .colouring{
+            color: red;
+            background-color: skyblue;
+            font-size: 30px;
+            font-family: fantasy;
+        }
+        .colouringpart2{
+            color: green;
+            background-color: black;
+            font-size: 30px;
+            font-family: cursive;
+            margin: 2px solid grey;
+            
+            border-radius: 10px;
+            text-decoration: underline;
+            border-style: inset;
+
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="block">
+        <p class="block">
+            yokaso watashivano Soul Society!
+
+        </p>
+    </nav>
+    <div class="block">
+        <h3>hey their, My name is <span id="username">ashwaq</span></h3>
+        <h5>HADONO kugikyu uruthenmeths <span  id="hadono">yari yari 99</span></h5>
+        <p class="paragraph">here is a code for you</p>
+        <pre><code>console.log('hey their')</code></pre>
+    </div>
+   <button onclick="freakn">click me</button>
+   
+    
+    <script>
+        function freakn(){
+            console.log("hey yo I am clicked");
+            alert("we are going good brother ");
+        }
+        
+        
+        const r=document.getElementById("username");
+        console.log(r);
+        r.innerText="ZANGITSA, and I'm the strongest evil ever discovered";
+        r.classList.add("colouring");
+     
+      const t=document.getElementById("hadono");
+      console.log(t);
+      t.innerText="bankai senbonzakhura khagayushi";
+      t.classList.add("colouringpart2");
+      t.parentElement.style.backgroundColor="yellow";
+      t.setAttribute("winterfill","1234"); 
+      
+      const y=document.querySelectorAll(".block");
+      y.forEach((x)=>console.log(x.innerHTML));
+      const h=document.getElementsByClassName("block");
+      console.log(h);
+      for(let f=0;f<h.length;f++){
+        console.log(h.item(f));
+        h.item(f).style.background="pink";
+      }
+
+
+
+      
+      
+      
+
+       
+    </script>
+    
+</body>
+</html>

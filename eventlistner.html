@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <nav class="block">
+        <p class="block">
+            yokaso watashivano Soul Society!
+
+        </p>
+    </nav>
+    <div class="block">
+        <h3 id="name-block">hey their, My name is <span id="username">ashwaq</span></h3>
+        <h5>HADONO kugikyu uruthenmeths <span  id="hadono">yari yari 99</span></h5>
+        <p class="paragraph">here is a code for you</p>
+        <pre><code>console.log('hey their')</code></pre>
+
+    </div>
+    <button id="myfun">click me</button>
+    <script>
+        
+        const y=document.getElementById("myfun");
+        const nameblock=document.getElementById("name-block");
+        
+        y.addEventListener("click",()=>{
+            if(nameblock.style.color==="red"){
+                nameblock.style.color="blue";
+            }
+            else{
+                nameblock.style.color="red";
+            }
+        });
+           
+        
+    </script>
+</body>
+</html>

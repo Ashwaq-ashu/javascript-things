@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .ashwaq{
+            color:blue;
+            font-size:30px;
+            font-family:cursive;
+            background-image:"dragon4.jpg" ;
+        }
+
+    </style>
+</head>
+<body>
+    <h1 id="benz">REBUILD</h1>
+    <p class="ashwaq">we were discussing about the dOM- which referse to Document object Model</p>
+    <script>
+        const para=document.querySelector(".ashwaq");
+        para.style.color="red";
+        para.style.backgroundColor="yellow";
+        para.style.fontSize="40px";
+        para.style.fontFamily="Arial";
+        para.textContent="this is changed using DOM";
+        alert("this is an alert box");
+        prompt("this is the prompt box","enter your name"
+        );
+        confirm("this is the confirm box");
+        const ash=querySelector("#benz");
+        ash.style.color="green";
+        ash.style.backgroundColor="pink";
+        ash.style.fontSize="50px";
+        ash.style.fontFamily="Verdana";
+        ash.innerText="DOM MANIPULATION COMPLETED";
+        ash.innerHTML="<em>DOM MANIPULATION COMPLETED</em>";
+        const babes=prompt("enter your name");
+        document.write("welcome "+babes+" to the world of javascript");
+
+
+    </script>
+</body>
+</html>

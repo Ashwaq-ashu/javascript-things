@@ -1,0 +1,1 @@
+console.log("hey yoo this is from the external script");
